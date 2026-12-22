@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Emisor2</title>
+	</head>
+	<body>
+		<center>
+			<h1>Formulari</h1>
+			<form action="./receptor.html">
+				<fieldset>
+					<legend>Dades personals</legend>
+					<label for="nom">Nom:</label><br>
+					<input type="text" name="nom" maxlength="30"><br>
+					<label for="cognom">Cogom:</label><br>
+					<input type="text" name="cognom" maxlength="30"><br>
+					<label for="naixement">Data de naixement:</label><br>
+					<input type="date" name="naixement">
+				</fieldset>
+				<fieldset>
+					<legend>Observacions</legend>
+					<textarea maxlength="250" cols="6" rows="5"></textarea>
+				</fieldset>
+				<br>
+				<input type="reset" value="reset"><br>
+				<input type="submit" value="Enviar">
+			</form>
+			<iframe src="./receptor.html" width="500px" heigth="600px"></iframe>
+		</center>
+	</body>
+</html>

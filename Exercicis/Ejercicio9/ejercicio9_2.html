@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9 parte 2 HTML y CSS</title>
+    <style>
+        .base {
+            width: 95%;
+            height: 200px;
+            background-color: gray;
+            display: grid;
+            padding: 10px;
+            grid-row-gap: 2px;
+            grid-column-gap: 2px;
+        }
+
+        .base div {
+            display: grid;
+            background-color: white;
+            align-items: center;
+            justify-items: center;
+        }
+
+        #b1 {
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+        }
+
+        #b2 {
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            grid-row-gap: 25px;
+        }
+
+        #b3 {
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            grid-column-gap: 25px;
+        }
+
+        #b4 {
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            grid-row-gap: 25px;
+            grid-column-gap: 25px;
+        }
+
+        #b5 {
+            grid-template-columns: 3fr 1fr 2fr;
+            grid-template-rows: 1fr 3fr 1fr;
+            grid-row-gap: 25px;
+            grid-column-gap: 25px;
+        }
+
+        #b6 {
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            grid-row-gap: 25px;
+            grid-column-gap: 25px;
+        }
+
+        #b7 {
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            grid-row-gap: 25px;
+            grid-column-gap: 25px;
+        }
+
+        #b8 {
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+            grid-row-gap: 25px;
+            grid-column-gap: 25px;
+        }
+
+        #b9 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-content: start;
+        }
+
+        #b10 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-content: center;
+        }
+
+        #b11 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-content: space-around;
+        }
+
+        #b12 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-content: space-evenly;
+        }
+
+        #b13 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-content: end;
+        }
+
+        #b14 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-content: stretch;
+        }
+
+        #b15 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-content: space-between;
+        }
+
+        #b16 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-content: start;
+        }
+
+        #b17 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-content: center;
+        }
+
+        #b18 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-content: space-around;
+        }
+
+        #b19 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-content: space-evenly;
+        }
+
+        #b20 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-content: end;
+        }
+
+        #b21 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-content: stretch;
+        }
+
+        #b22 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-content: space-between;
+        }
+
+        #b23 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-items: start;
+        }
+
+        #b24 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-items: center;
+        }
+
+        #b25 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-items: end;
+        }
+
+        #b26 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            justify-items: stretch;
+        }
+
+        #b27 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-items: start;
+        }
+
+        #b28 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-items: center;
+        }
+
+        #b29 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-items: center;
+        }
+
+        #b30 {
+            grid-template-columns: 50px 50px;
+            grid-template-rows: 50px 50px;
+            align-items: stretch;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="base" id="b1">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+    </div>
+    <br>
+    <div class="base" id="b2">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+    </div>
+    <br>
+    <div class="base" id="b3">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+    </div>
+    <br>
+    <div class="base" id="b4">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+    </div>
+    <br>
+    <div class="base" id="b5">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+    </div>
+    <br>
+    <div class="base" id="b6">
+        <div style="grid-area: 1/1/2/3;">1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+    <br>
+    <div class="base" id="b7">
+        <div style="grid-area: 1/1/3/2;">1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+    <br>
+    <div class="base" id="b8">
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div style="grid-area: 2/1/5/3;">1</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+    </div>
+    <br>
+    <div class="base" id="b9">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b10">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b11">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b12">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b13">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b14">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b15">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b16">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b17">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b18">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b19">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b20">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b21">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b22">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b23">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b24">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b25">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b26">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b27">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b28">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b29">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+    <div class="base" id="b30">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+    <br>
+</body>
+</html>

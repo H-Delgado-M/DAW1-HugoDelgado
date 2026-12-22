@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Emisor3</title>
+	</head>
+	<body>
+		<center>
+			<img src="./img/sofas.png" width="500px" height="400px">
+			<form action="./receptor.html" target='iframe_1'>
+				<fieldset>
+					<label for="model">Modelo:</label><br>
+					<select name="model">
+						<option value="everest">Everest</option>
+						<option value="kilimanjaro">Kilimanjaro</option>
+						<option value="aneto">Aneto</option>
+					</select><br>
+					<label for="mesura">Medida:</label><br>
+					<select name="mesura">
+						<option value="2.40">2,40</option>
+						<option value="2.60">2,60</option>
+						<option value="2.80">2,80</option>
+						<option value="3.00">3,00</option>
+					</select><br>
+					<label for="clongue">Chaise longue:</label><br>
+					<select name="clongue">
+						<option value="sin_clongue">Sin chaise longue</option>
+						<option value="izq_clongue">A la izquierda</option>
+						<option value="drch_clongue">A la derecha</option>
+					</select><br>
+					<label for="color">Color:</label><br>
+					<input type="color" value="000000" name="color"><br>
+					<label>Opciones:</label><br>
+					<input type="checkbox" name="opcion1" value="antimanchas">
+					<label for ="opcion1">Antimanchas</label><br>
+					<input type="checkbox" name="opcion2" value="a_prueba_de_animales">
+					<label for="opcion2">A prueba de animales</label><br>
+					<input type="checkbox" name="opcion3" value="electrificado">
+					<label for="opcion3">Electrificado</label><br>
+					<input type="checkbox" name="opcion4" value="bagul">
+					<label for="opcion4">Bagul</label>
+				</fieldset>
+				<input type="submit" value="Env&iacute;o urgente">
+				<input type="reset" value="Reinicia">
+		</form>
+		<iframe name='iframe_1' width='75%' height="750px"></iframe>
+		</center>
+	</body>
+	
+</html>
